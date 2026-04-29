@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hongbi"
+version = "0.1.0"
+description = "小红书批量内容生产工具"
+authors = []
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "Pillow>=10.0",
+    "httpx>=0.25",
+]
+
+[project.scripts]
+hongbi = "hongbi.cli.main:cli"
+
+[tool.setuptools.packages.find]
+include = ["hongbi*"]
